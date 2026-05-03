@@ -1,0 +1,5 @@
+start - /start
+help - /help
+need - /need
+news - /news
+menu - /menu
